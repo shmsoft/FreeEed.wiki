@@ -6,4 +6,4 @@ Thus far, this is the result of two Sundays' worth of work and a week of on-and-
 
 The project is in the early development stage, but is moving fast, and follows the "commit early, commit often" motto, for more open communications. The README clearly documents which features are working, which are in progress, and which are planned for the future.
 
-For communications, you can join the Google Group, http://groups.google.com/group/freediscovery, until a find its equivalent here on GitHub.
+For communications, you can join the Google Group, http://groups.google.com/group/freediscovery, until I find its equivalent here on GitHub.
