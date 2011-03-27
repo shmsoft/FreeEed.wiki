@@ -1,0 +1,36 @@
+# Purpose of the project
+
+The purpose of the FreeEed - Free Electronic Evidence Discovery Project - is to lay down the foundation of a correctly architected system for eDiscovery, one that will be scalable to process and store any amounts of electronic information, and flexible enough to accommodate disparate sources of data collection, both now 
+and in the future.
+
+Specifically, FreeEed software is intended to process any number of electronic documents,extract metadata and text, and cull them based on keywords. It produces a "load file", containing all available metadata, and an output zip file, which contains all of the text extracted from each document, as well as original, or "native" files.
+
+The basic philosophy of FreeEed is “make it work.” While commercial eDiscovery providers have to accommodate every possible option, such as MSG production, for example, the FreeEed, by contrast, is good enough if it allows eDiscovery to proceed. People can add options and extensions, if they want.
+
+The basic building blocks of the system are HDFS, Hadoop, HBase/SimpleDB, Tika, Lucene. These are the obvious choices for any crawler, and eDiscovery crawler is similar enough to any web crawler, so that whatever worked for Google and Nutch, should be applicable for FreeEed also.
+
+FreeEed is open-sourced under the Apache 2.0 License. This is the same license as used by Hadoop, HBase, Tika, and Lucene. It allows the same usage as these popular software packages, and stops others
+from close-sourcing it.
+
+You will be able to run FreeEed locally, on a private Hadoop cluster, and on Amazon EC2.
+
+The project is hosted on GitHub and its home is on [[http://freeeed.org]].
+
+The architecture of the system is straightforward.
+ 
+**Staging.** All files that require processing are packaged into archives and 
+uploaded to HDFS/S3. This approach avoids problems with too many files in 
+HDFS and follows the common practice outlined by Sierra: 
+[[http://stuartsierra.com/2008/04/24/a-million-little-files]] File system metadata 
+(custodian, dates, etc.) are packaged into the archive together with the file. 
+This is needed for processing and opens a way for future integration 
+with forensics investigations.
+
+**Processing.** Processing is organized by the Hadoop framework. Each file is read from the archive, is assigned a permanent id using HBase/SimpleDB, and processed with Tika, which extracts text and metadata. 
+Metadata, text, and the file itself are stored in HBase/SimpleDB.
+
+**Indexing.** Each project creates its own Lucene index for later searches. 
+
+**Output.** Metadata results are output in CSV file, while the native files and the extracted text are stored in a zip file(s).
+
+The end results can be used for culling and producing native files for legal review. 
