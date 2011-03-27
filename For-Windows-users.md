@@ -1,0 +1,1 @@
+You cannot currently run the program in Windows, but you can analyze the sample output, which you can find in the sample-output folder.
