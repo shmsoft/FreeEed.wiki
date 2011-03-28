@@ -1,6 +1,6 @@
-Culling request is set in the parameters file. First of all, there is a default.freeeed.properties parameter file, which is always read by the program when it is run.
+Culling request is set in the parameters file. First of all, there is a default.freeeed.properties parameter file, which is always read by the program when it runs.
 
-Secondly, you can overwrite its values by using the -param_file when running, and giving your additions there.
+Secondly, you can overwrite its values by using the -param_file option, and giving your additions there.
 
 For example, if you run your program like this:
 
