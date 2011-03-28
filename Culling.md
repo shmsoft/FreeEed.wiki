@@ -1,12 +1,4 @@
-Culling request is set in the parameters file. First of all, there is a default.freeeed.properties parameter file, which is always read by the program when it runs.
-
-Secondly, you can overwrite its values by using the -param_file option, and giving your additions there.
-
-For example, if you run your program like this:
-
-`java -jar dist/FreeEed -process local -param_file my.freeeed.properties`
-
-then my.freeeed.properties should contain your parameters. 
+Culling request is set in the parameters file, described in [[Setting processing parameters]] page.
 
 The complete culling string syntax is found here: [[http://lucene.apache.org/java/3_0_3/queryparsersyntax.html]]. You must prefix your field with the work "content" to search in the document text, so for example
 
