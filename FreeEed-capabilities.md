@@ -4,7 +4,7 @@ Current capabilities
 
 * process multiple input directories
 * works locally
-* supported file formats - all Tika-supported formats, http://tika.apache.org/0.9/formats.html
+* [[Supported File Formats]]
 * output metadata in CSV as a load file
 * read processing parameters from a parameter file
 
