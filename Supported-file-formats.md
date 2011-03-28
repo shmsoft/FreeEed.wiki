@@ -1,33 +1,21 @@
 Here is the list, largely from tika-0.9, but also with some additions
 
-org.apache.tika.parser.AutoDetectParser (Composite Parser):
-  org.apache.tika.parser.DefaultParser (Composite Parser):
-    org.apache.tika.parser.asm.ClassParser
       application/java-vm
-    org.apache.tika.parser.audio.AudioParser
       audio/x-aiff
       audio/x-wav
       audio/basic
-    org.apache.tika.parser.audio.MidiParser
       audio/midi
       application/x-midi
-    org.apache.tika.parser.dwg.DWGParser
       image/vnd.dwg
-    org.apache.tika.parser.epub.EpubParser
       application/epub+zip
-    org.apache.tika.parser.feed.FeedParser
       application/atom+xml
       application/rss+xml
-    org.apache.tika.parser.font.TrueTypeParser
       application/x-font-ttf
-    org.apache.tika.parser.hdf.HDFParser
       application/x-hdf
-    org.apache.tika.parser.html.HtmlParser
       application/xhtml+xml
       application/x-asp
       application/vnd.wap.xhtml+xml
       text/html
-    org.apache.tika.parser.image.ImageParser
       image/x-psd
       image/png
       image/x-icon
@@ -35,21 +23,14 @@ org.apache.tika.parser.AutoDetectParser (Composite Parser):
       image/bmp
       image/x-xcf
       image/vnd.wap.wbmp
-    org.apache.tika.parser.image.TiffParser
       image/tiff
-    org.apache.tika.parser.iwork.IWorkPackageParser
       application/vnd.apple.iwork
-    org.apache.tika.parser.iwork.IWorkParser
       application/vnd.apple.keynote
       application/vnd.apple.pages
       application/vnd.apple.numbers
-    org.apache.tika.parser.jpeg.JpegParser
       image/jpeg
-    org.apache.tika.parser.mail.RFC822Parser
       message/rfc822
-    org.apache.tika.parser.mbox.MboxParser
       application/mbox
-    org.apache.tika.parser.microsoft.OfficeParser
       application/vnd.ms-excel.sheet.binary.macroenabled.12
       application/x-mspublisher
       application/x-tika-msoffice
@@ -58,7 +39,6 @@ org.apache.tika.parser.AutoDetectParser (Composite Parser):
       application/vnd.ms-powerpoint
       application/msword
       application/vnd.visio
-    org.apache.tika.parser.microsoft.ooxml.OOXMLParser
       application/vnd.openxmlformats-officedocument.presentationml.slideshow
       application/vnd.ms-word.document.macroenabled.12
       application/vnd.ms-powerpoint.slideshow.macroenabled.12
@@ -75,11 +55,8 @@ org.apache.tika.parser.AutoDetectParser (Composite Parser):
       application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
       application/vnd.ms-powerpoint.presentation.macroenabled.12
       application/vnd.openxmlformats-officedocument.wordprocessingml.template
-    org.apache.tika.parser.mp3.Mp3Parser
       audio/mpeg
-    org.apache.tika.parser.netcdf.NetCDFParser
       application/x-netcdf
-    org.apache.tika.parser.odf.OpenDocumentParser
       application/vnd.oasis.opendocument.spreadsheet-template
       application/vnd.oasis.opendocument.text-template
       application/vnd.oasis.opendocument.chart-template
@@ -113,9 +90,7 @@ org.apache.tika.parser.AutoDetectParser (Composite Parser):
       application/x-vnd.oasis.opendocument.chart
       application/x-vnd.oasis.opendocument.formula
       application/x-vnd.oasis.opendocument.text-master
-    org.apache.tika.parser.pdf.PDFParser
       application/pdf
-    org.apache.tika.parser.pkg.PackageParser
       application/x-tar
       application/x-archive
       application/x-gtar
@@ -124,12 +99,8 @@ org.apache.tika.parser.AutoDetectParser (Composite Parser):
       application/x-bzip2
       application/zip
       application/x-bzip
-    org.apache.tika.parser.rtf.RTFParser
       application/rtf
-    org.apache.tika.parser.txt.TXTParser
       text/plain
-    org.apache.tika.parser.video.FLVParser
       video/x-flv
-    org.apache.tika.parser.xml.DcXMLParser
       application/xml
       image/svg+xml
