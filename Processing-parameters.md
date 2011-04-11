@@ -11,13 +11,12 @@ Thirdly, command-line parameters overwrite all parameters read from parameter fi
 
 _**Notes on available parameters:**_
 
-`input=(my file directory)` tells the program to pick up for staging all files from this directory. You can have multiple `input` parameters, for example,
+`input=(my file directory)` tells the program to pick up for staging all files from this directory. You can have multiple directories in the `input` parameter, separated by a comma, for example,
 
-`input=(my file directory)`<br>
-`input=(my other file directory)`
+`input=(my file directory), (my other file directory)`
 
 and they will all be treated as a single data source for a single custodian. The name of this custodian is given as
 
 `custodian=Tom Peters`
 
-For more data source, you can have `input1, input2`, and so on, structured in the same way (there can be multiple `input1` for example). Corresponding to these, you will have `custodian1`, `custodian2`, etc.
+For more data source, you can have `input1, input2`, and so on, structured in the same way. Corresponding to these, you will have `custodian1`, `custodian2`, etc.
