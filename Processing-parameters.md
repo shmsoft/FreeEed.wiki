@@ -13,7 +13,7 @@ _**Notes on available parameters:**_
 
 `input=(my file directory)` tells the program to pick up all files from this directory. You can have multiple `input` parameters, for example,
 
-`input=(my file directory)`
+`input=(my file directory)` 
 `input=(my other file directory)`
 
 and they will all be treated as a single data source for a single custodian. The name of this custodian is given as
