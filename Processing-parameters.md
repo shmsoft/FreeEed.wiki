@@ -11,7 +11,7 @@ Thirdly, command-line parameters overwrite all parameters read from parameter fi
 
 _**Notes on available parameters:**_
 
-`input=(my file directory)` tells the program to pick up all files from this directory. You can have multiple `input` parameters, for example,
+`input=(my file directory)` tells the program to pick up for staging all files from this directory. You can have multiple `input` parameters, for example,
 
 `input=(my file directory)`<br>
 `input=(my other file directory)`
