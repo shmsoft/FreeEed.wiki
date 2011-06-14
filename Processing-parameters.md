@@ -3,7 +3,7 @@ First of all, there is a default.freeeed.properties parameter file, which is alw
 Secondly, you can overwrite its values by using the -param_file option, and giving your additions there.
 For example, if you run your program like this:
 
-`java -jar dist/FreeEed -process local -param_file my.freeeed.properties`
+`java -jar dist/FreeEed.jar -param_file my.freeeed.properties -stage -process local`
 
 then `my.freeeed.properties` should contain your parameters.
 
