@@ -1,3 +1,5 @@
+# Supported file formats
+
 Here is the list, largely from tika-0.9, but also with some additions
 
       application/java-vm
