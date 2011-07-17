@@ -6,8 +6,8 @@ Specifically, FreeEed software is intended to process any number of electronic d
 
 _The two most important things about FreeEed:_
 
-1. It really works and can process data, make it searchable, and output results as a CSV file, with native documents in a zip file. No MS Office install is needed, although Ubuntu Linux is recommended.
+1 - It really works and can process data, make it searchable, and output results as a CSV file, with native documents in a zip file. No MS Office install is needed, although Ubuntu Linux is recommended.
 
-2. It is designed to be scalable. A future release will implement the ability to work on a Hadoop cluster of tens or hundreds of machines. Work will be divided among and processed by all the machines. It will also work on the Amazon EC2 cloud.
+2 - It is designed to be scalable. A future release will implement the ability to work on a Hadoop cluster of tens or hundreds of machines. Work will be divided among and processed by all the machines. It will also work on the Amazon EC2 cloud.
 
 
