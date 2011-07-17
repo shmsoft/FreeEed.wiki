@@ -1,13 +1,13 @@
-First of all, there is a default.freeeed.properties parameter file, which is always read by the program when it runs. 
+There is a default.freeeed.properties parameter file, which is always read by the program when it runs. 
 
-Secondly, you can overwrite its values by using the -param_file option, and giving your additions there.
+The file's values can be overwritten by using the -param_file option.
 For example, if you run your program like this:
 
 `java -jar dist/FreeEed.jar -param_file my.freeeed.properties -stage -process local`
 
 then `my.freeeed.properties` should contain your parameters.
 
-Thirdly, command-line parameters overwrite all parameters read from parameter files.
+Command-line parameters overwrite all parameters read from parameter files.
 
 _**Notes on available parameters:**_
 
