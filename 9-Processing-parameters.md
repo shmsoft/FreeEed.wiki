@@ -1,3 +1,5 @@
+# Processing parameters
+
 There is a default.freeeed.properties parameter file, which is always read by the program when it runs.
 
 The file's values can be overwritten by using the -param_file option.
