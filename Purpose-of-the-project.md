@@ -1,13 +1,12 @@
 # Purpose of the project
 
-The purpose of the FreeEed - Free Electronic Evidence Discovery Project - is to lay down the foundation of a correctly architected system for eDiscovery, one that will be scalable to process and store any amounts of electronic information, and flexible enough to accommodate disparate sources of data collection, both now 
-and in the future.
+The purpose of the FreeEed - Free Electronic Evidence Discovery Project - is to lay down the foundation of a correctly architected system for eDiscovery, one that will be scalable to process and store any amounts of electronic information, and flexible enough to accommodate disparate sources of data collection, both now and in the future.
 
-Specifically, FreeEed software is intended to process any number of electronic documents,extract metadata and text, and cull them based on keywords. It produces a "load file", containing all available metadata, and an output zip file, which contains all of the text extracted from each document, as well as original, or "native" files.
+Specifically, FreeEed software is intended to process any number of electronic documents, extract metadata and text, and cull them based on keywords. It produces a "load file", containing all available metadata, and an output zip file, which contains all of the text extracted from each document, as well as original (or "native") files.
 
 _The two most important things about FreeEed:_
 
-1. It really works and can process data, make it searchable, and output results as a CSV files, with native documents in a zip file. No MS Office install is needed, although Ubuntu Linux is recommended.
+1. It really works and can process data, make it searchable, and output results as a CSV file, with native documents in a zip file. No MS Office install is needed, although Ubuntu Linux is recommended.
 
 1. It is scalable: if you have tens or hundreds of machines and have set up a Hadoop cluster on them, it will work using all these machines, dividing the load and processing all the data. The same code will work on one machine or on hundreds. It also works on the Amazon EC2 cloud.
 
