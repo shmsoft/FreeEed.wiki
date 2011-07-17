@@ -19,6 +19,6 @@ Future
 * create Lucene index for searches
 * allow searching and culling through the browser interface
 * computer-suggested tags and relevance (linguistic analysis with Mahout and NLTK)
-* whatever the users of FreeEed will suggest
+* whatever the users of FreeEed suggest
 
 Thank you.
