@@ -8,34 +8,6 @@ _The two most important things about FreeEed:_
 
 1. It really works and can process data, make it searchable, and output results as a CSV file, with native documents in a zip file. No MS Office install is needed, although Ubuntu Linux is recommended.
 
-1. It is scalable: if you have tens or hundreds of machines and have set up a Hadoop cluster on them, it will work using all these machines, dividing the load and processing all the data. The same code will work on one machine or on hundreds. It also works on the Amazon EC2 cloud.
+2. It is designed to be scalable. A future release will implement the ability to work on a Hadoop cluster of tens or hundreds of machines. Work will be divided among and processed by all the machines. It will also work on the Amazon EC2 cloud.
 
-The basic philosophy of FreeEed is “make it work.” While commercial eDiscovery providers have to accommodate every possible option, such as MSG production, for example, the FreeEed, by contrast, is good enough if it allows eDiscovery to proceed. People can add options and extensions, if they want.
 
-The basic building blocks of the system are HDFS, Hadoop, HBase/SimpleDB, Tika, Lucene. These are the obvious choices for any crawler, and eDiscovery crawler is similar enough to any web crawler, so that whatever worked for Google and Nutch, should be applicable for FreeEed also.
-
-FreeEed is open-sourced under the Apache 2.0 License. This is the same license as used by Hadoop, HBase, Tika, and Lucene. It allows the same usage as these popular software packages, and stops others
-from close-sourcing it.
-
-You will be able to run FreeEed locally, on a private Hadoop cluster, and on Amazon EC2.
-
-The project is hosted on GitHub and its home is on [[http://freeeed.org]].
-
-The architecture of the system is straightforward.
- 
-**Staging.** All files that require processing are packaged into archives and 
-uploaded to HDFS/S3. This approach avoids problems with too many files in 
-HDFS and follows the common practice outlined by Sierra: 
-[[http://stuartsierra.com/2008/04/24/a-million-little-files]] File system metadata 
-(custodian, dates, etc.) are packaged into the archive together with the file. 
-This is needed for processing and opens a way for future integration 
-with forensics investigations.
-
-**Processing.** Processing is organized by the Hadoop framework. Each file is read from the archive, is assigned a permanent id using HBase/SimpleDB, and processed with Tika, which extracts text and metadata. 
-Metadata, text, and the file itself are stored in HBase/SimpleDB.
-
-**Indexing.** Each project creates its own Lucene index for later searches. 
-
-**Output.** Metadata results are output in CSV file, while the native files and the extracted text are stored in a zip file(s).
-
-The end results can be used for culling and producing native files for legal review. 
