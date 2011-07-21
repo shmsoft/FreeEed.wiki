@@ -1,6 +1,7 @@
 # Prerequisites
 
 Ubuntu Linux
+
 Latest Java from Oracle
 
 FreeEed uses some Linux utilities that should be pre-installed. Here are the installation instructions:
