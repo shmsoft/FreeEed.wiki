@@ -3,6 +3,10 @@
 Ubuntu Linux
 
 Latest Java from Oracle
+Note: Natty Narwhal has a problem with Java Oracle install, and the workaround is to do this:
+sudo add-apt-repository ppa:ferramroberto/java
+sudo apt-get update
+sudo apt-get install sun-java6-jre sun-java6-plugin sun-java6-fonts 
 
 FreeEed uses some Linux utilities that should be pre-installed. Here are the installation instructions:
 
