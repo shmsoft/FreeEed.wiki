@@ -3,6 +3,7 @@
 Ubuntu Linux
 
 Latest Java from Oracle
+
 Note: Natty Narwhal has a problem with Java Oracle install, and the workaround is to do this:
 
 sudo add-apt-repository ppa:ferramroberto/java
