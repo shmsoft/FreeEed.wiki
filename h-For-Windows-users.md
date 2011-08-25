@@ -4,4 +4,4 @@ You can not currently run the program in Windows, but you can analyze the sample
 
 You can also install Ubuntu by going to [[http://www.ubuntu.com/]] and following the instructions.
 
-In the new future, FreeEed will work on Windows, Mac, and Linux, using your Amazon account.
+In the near future, FreeEed will work on Windows, Mac, and Linux, using your Amazon account.
