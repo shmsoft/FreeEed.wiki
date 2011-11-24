@@ -1,6 +1,6 @@
 # Prerequisites
 
-FreeEed will run in Windows or in Linux, provided that Java is installed. For text extraction and culling of all format no additional software is needed
+FreeEed will run in Windows or in Linux, provided that Java is installed. For text extraction and culling of all format no additional software is needed.
 
 For image creation (PDF) you need OpenOffice or OfficeLibre 
 
