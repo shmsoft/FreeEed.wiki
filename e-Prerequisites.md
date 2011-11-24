@@ -1,14 +1,14 @@
 # Prerequisites
 
-Ubuntu Linux
+FreeEed will run in Windows or in Linux, provided that Java is installed
+For text extraction and culling of all format no additional software is needed
 
-Latest Java from Oracle
+For image creation (PDF) you need OpenOffice or OfficeLibre 
 
-Note: Ubuntu Natty Narwhal, follow these instructions, http://corecontentonly.com/2011/04/30/installing-java-on-ubuntu-11-04-natty-narwhal/
+On Linux, you need
 
-FreeEed uses some Linux utilities that should be pre-installed. Here are the installation instructions:
+readpst (for PST processing)
+wkhtmltopdf (for PDF generation from HTML files)
 
-[readpst](http://www.five-ten-sg.com/libpst/packages/) - used for extracting emails and contacts from Microsoft Outlook (PST) files. The easiest way to get and install it is by running the following command:
+FreeEed will tell you which utilities you need if you are missing, and how to install them
 
-**sudo apt-get install readpst**
-(It is only needed for processing PST's, and if you don't have it - FreeEed will tell you).
