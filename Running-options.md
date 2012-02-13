@@ -25,3 +25,5 @@ Possible choices: csv, hive. csv option results in comma-separated file with met
 file-system = local
 
 skip = 1
+
+Skip a certain number of documents, for testing purpose. For example, with skip = 1, every second document is skipped.
