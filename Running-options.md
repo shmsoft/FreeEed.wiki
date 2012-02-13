@@ -1,4 +1,4 @@
-Below are project options and their explanations
+**Below are project options and their explanations. It follows the actual *.project format used by FreeEed.**
 
 files-per-zip-staging = 50
 
@@ -18,8 +18,9 @@ process-where = local
 
 culling = 
 
-# choices: csv, hive
 load-format = hive
+
+Possible choices: csv, hive. csv option results in comma-separated file with metadata elements which can be open in MS Excel or OpenOffice Calc
 
 file-system = local
 
