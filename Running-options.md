@@ -20,7 +20,11 @@ culling =
 
 metadata = standard
 
-Possible choices: standard, all. "standard" option give the metadata found in the standard-metadata-names.properties file, with mapping; "all" option adds to this all found metadata, as reflected in the last line of the load file
+Possible choices for metadata: standard, all. "standard" option give the metadata found in the standard-metadata-names.properties file, with mapping; "all" option adds to this all found metadata, as reflected in the last line of the load file
+
+field-separator = TAB
+
+Possible choices for field-separator: TAB (\t), ONE ('\u0001')
 
 file-system = local
 
