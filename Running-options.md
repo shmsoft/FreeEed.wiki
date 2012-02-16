@@ -18,9 +18,9 @@ process-where = local
 
 culling = 
 
-load-format = hive
+metadata = standard
 
-Possible choices: csv, hive. csv option results in comma-separated file with metadata elements which can be open in MS Excel or OpenOffice Calc
+Possible choices: standard, all. "standard" option give the metadata found in the standard-metadata-names.properties file, with mapping; "all" option adds to this all found metadata, as reflected in the last line of the load file
 
 file-system = local
 
