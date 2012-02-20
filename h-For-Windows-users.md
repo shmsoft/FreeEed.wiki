@@ -1,7 +1,7 @@
 # For Windows users
 
-You can not currently run the program in Windows, but you can analyze the sample output, which can be found in the sample-output folder.
+FreeEed runs well on Windows as a standalone utility. It uses a proprietary driver for PST extraction, which is licences to FreeEed users for free.
 
-You can also install Ubuntu by going to [[http://www.ubuntu.com/]] and following the instructions.
+For Hadoop cluster, Linus is recommended
 
-In the near future, FreeEed will work on Windows, Mac, and Linux, using your Amazon account.
+In the near future, you will be able to run FreeEed through your browser, using your Amazon account.
