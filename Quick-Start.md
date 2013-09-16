@@ -1,0 +1,29 @@
+# FreeEed Quick Start
+
+## 1.) Installation
+Download the binary and install it:https://s3.amazonaws.com/shmsoft/SHMcloud.zip
+The archive is password protected. Please get your code from FreeEed-key@shmsoft.com
+
+## 2.) Run the application
+* Double click on the shmcloud_player.bat
+
+## 3.) Process your data
+
+* Create your project
+* Add your local folders/remote files
+* Stage the data: Process -> Stage
+* Process it locally: Process -> Process Locally
+
+## 4.) See the results
+* Open the output folder: Review -> Open output folder
+* Check the metadata.txt files, containing all processed documents and their metadata
+* The native zip, containing the original native files been processed
+
+## 5.) View results with Solr
+* Install Solr 4: http://archive.apache.org/dist/lucene/solr/4.0.0/apache-solr-4.0.0.zip
+* Configure Solr for FreeEed: Copy the folder <freeed installation dir>/config/solr/shmcloud to <solr installation dir>/example/solr
+* Run Solr: <solr installation dir>/example/start.bat
+* Configure FreeEed to upload to Solr: Edit -> Project Settings -> Search -> Prepare Solr Search
+* Check Solr endpoint configuration: Settings -> Program Settings
+* Do Process Locally again
+* Check Solr documents under Solr, something like: http://localhost:8983/solr/admin
