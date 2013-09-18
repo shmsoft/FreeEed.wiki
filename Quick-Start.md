@@ -35,4 +35,4 @@ The archive is password protected. Please get your code from FreeEed-key@shmsoft
 * Start your own cluster: AWS -> Cluster control. Wait until you got "Ready" message.
 * Start your Amazon processing by clicking on AWS -> Process on Amazon
 * Once the processing is ready, check your results: Review -> Open output folder
-* For more details, please check this document: https://docs.google.com/a/shmsoft.com/document/d/1EgPhmEZCrS3iCvgDyouSviTPqHhv-xXV3A71JgYEnjM/edit
+* For more details, please check this document: http://freeeed.org/images/doc/FreeEedManual.pdf
