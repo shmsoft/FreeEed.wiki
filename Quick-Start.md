@@ -1,7 +1,7 @@
 # FreeEed Quick Start
 
 ## 1.) Installation
-Download the binary and install it:https://s3.amazonaws.com/shmsoft/SHMcloud.zip
+Download the binary and install it: https://s3.amazonaws.com/shmsoft/FreeEed.zip
 The archive is password protected. Please get your code from FreeEed-key@shmsoft.com
 
 ## 2.) Run the application
