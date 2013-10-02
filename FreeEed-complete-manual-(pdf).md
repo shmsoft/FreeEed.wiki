@@ -1,0 +1,1 @@
+###[FreeEed complete manual (pdf)](http://freeeed.org/images/doc/FreeEedManual.pdf)
