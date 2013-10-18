@@ -1,4 +1,4 @@
-Let's start with Austin's letter and flesh this out
+# Let's start with Austin's letter and flesh this out
 
 1) Pass 1   - Input Zip Files
               - Map1    -> Explodes Zips into folders on HDFS (or other
