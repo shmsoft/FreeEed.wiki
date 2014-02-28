@@ -1,14 +1,13 @@
 # Installation
 
 1. Install Ubuntu
-2. Install the latest Java from Oracle/Sun. If you already have Java 6, it will do.
-3. Unpack the  zip into the your home folder. 
-4. Verify the install by double-clicking on `run_gui.sh`.
+1. Install the latest Java from Oracle/Sun. If you already have Java 6, it will do.
+1. Unpack the  zip into the your home folder. 
+1. Verify the install by double-clicking on `run_gui.sh`.
 
-To install readpst
-Download the latest package from here: http://www.five-ten-sg.com/libpst/packages/
-Unzip and follow the instructions
-Before build, you will need
-`sudo apt-get install python-dev`
-`sudo apt-get install libboost-python-dev`
-`sudo apt-get install libgsf-1-dev`
+To install readpst, download the latest package from here: http://www.five-ten-sg.com/libpst/packages/. 
+Unzip and follow the instructions in README. 
+Before the build, you will need
+* `sudo apt-get install python-dev`
+* `sudo apt-get install libboost-python-dev`
+* `sudo apt-get install libgsf-1-dev`
