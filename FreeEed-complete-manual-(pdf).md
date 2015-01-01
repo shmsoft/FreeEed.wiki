@@ -1,1 +1,1 @@
-###[FreeEed complete manual (pdf)](http://freeeed.org/images/doc/FreeEedManual.pdf)
+###[FreeEed complete manual (pdf)](https://github.com/markkerzner/FreeEed/blob/master/doc/FreeEedManual.pdf)
