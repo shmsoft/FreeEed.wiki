@@ -6,4 +6,3 @@
 * A corporation that wants to implement its own eDiscovery and/or compliance solution
 * Anybody who wants to have fun with eDiscovery.
 
-And, by all means, please tell us what's missing, since I am always looking for what to add next - so that you can use it productively in your work.
