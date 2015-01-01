@@ -6,7 +6,7 @@ Current capabilities
 
 * process multiple input directories
 * works locally
-* [[Supported File Formats]]
+* Supported File Formats
 * output metadata in CSV as a load file
 * read processing parameters from a parameter file
 
