@@ -1,1 +1,0 @@
-###[FreeEed complete manual (pdf)](https://github.com/markkerzner/FreeEed/blob/master/doc/FreeEedManual.pdf)
