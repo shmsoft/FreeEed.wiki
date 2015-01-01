@@ -1,26 +1,8 @@
-# FreeEed capabilities
+## Capabilities
 
-Here is the list of current/in progress/future capabilities. Please come back often, as this list keeps changing. For the most up-to-date news, subscribe to [[http://groups.google.com/group/freediscovery]].
-
-Current capabilities
-
-* process multiple input directories
-* works locally
-* Supported File Formats
-* output metadata in CSV as a load file
-* read processing parameters from a parameter file
-
-In progress
-
-* culling 
-* process PST mailboxes
-* work on a private Hadoop cluster and on Amazon cloud (EMR)
-
-Future 
-
-* create Lucene index for searches
-* allow searching and culling through the browser interface
-* computer-suggested tags and relevance (linguistic analysis with Mahout and NLTK)
-* whatever the users of FreeEed suggest
-
-Thank you.
+* Works in Windows, Mac, Linux, VirtualBox, Amazon AWS cloud
+* Ability to process over 1,400 file types, including MS Office and PST files (Tika formats and more)
+* OCR
+* Culling
+* Document review
+* Imaging, that is, conversion of documents to PDF
