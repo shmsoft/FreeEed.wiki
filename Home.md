@@ -1,4 +1,7 @@
 [Purpose of the project](https://github.com/markkerzner/FreeEed/wiki/Purpose-of-the-project)  
 [FreeEed capabilities](https://github.com/markkerzner/FreeEed/wiki/FreeEed-capabilities)  
 [Prerequisites](https://github.com/markkerzner/FreeEed/wiki/Prerequisites)  
-[PDF manual](https://github.com/markkerzner/FreeEed/wiki/FreeEed-complete-manual)  
+[Who is it for](https://github.com/markkerzner/FreeEed/wiki/Who-is-it-for)  
+[Quick start](https://github.com/markkerzner/FreeEed/wiki/Quick-Start)
+[PDF manual](https://github.com/markkerzner/FreeEed/wiki/FreeEed-complete-manual)
+  
