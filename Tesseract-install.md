@@ -1,5 +1,9 @@
 To have OCR capabilities, you need to install Tesseract.
 
+The last I looked at it, I only needed to do this on Ubuntu:
+
+sudo apt-get install tesseract-ocr
+
 Tesseract installation guide.
 
 References:
