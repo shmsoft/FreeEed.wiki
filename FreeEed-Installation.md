@@ -1,3 +1,5 @@
+# Multiple installations are pre-built and can be found on [FreeEed.org](http://www.freeeed.org)
+
 # Installation
 
 1. Install Ubuntu
