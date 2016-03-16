@@ -1,13 +1,16 @@
-# FreeEed Quick Start
+# FreeEed quick start
 
-### Run the program
+### To run the program on Windows, Mac, Linux
 
-1. Go to the [Download section here](http://freeeed.org/index.php/download), download the complete pack.  
-2. Unzip.  
-3. Run start_all.bat in Windows, start_all.sh in Mac or Linux.
+1. Go to the [Download section here](http://freeeed.org/index.php/download), download the complete pack  
+2. Unzip
+3. Run start_all.bat in Windows, start_all.sh in Mac or Linux
  
-the same steps apply to the VirtualBox VM
+### To run in the virtualBox or VMWare
 
+1. Download the *.ova file
+2. Import appliance in VirtualBox
+3. Run start_all.sh in the FreeEed folder
 
 ###Process data
 
