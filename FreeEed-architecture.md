@@ -1,0 +1,1 @@
+# FreeEed architecture (for developers)
