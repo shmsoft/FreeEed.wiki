@@ -6,14 +6,15 @@
 2. Unzip
 3. Run start_all.bat in Windows, start_all.sh in Mac or Linux
  
-### To run in the virtualBox or VMWare
+### To run in VirtualBox or VMWare
 
 1. Download the *.ova file
-2. Import appliance in VirtualBox
+2. Import appliance in VirtualBox or open in VMWare Player
 3. Run start_all.sh in the FreeEed folder
 
 ###Process data
 
+* We suggest to first run through provided sample project, to verify the install
 * Create your project
 * Add your local folders/remote files
 * Stage the data: Process -> Stage
