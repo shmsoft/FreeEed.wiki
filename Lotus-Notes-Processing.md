@@ -8,6 +8,6 @@
 * You should be ready to go, just process your NSF files
 
 ## 2.) External processing
-* Setup your external processing application, more info you can find here: https://github.com/markkerzner/FreeEedEx/wiki
+* Setup your external processing application, more info you can find here: [https://github.com/markkerzner/FreeEedEx/wiki](https://github.com/markkerzner/FreeEedEx/wiki)
 * Configure your FreeEed player to point to it using this property: ep_endpoint
 * Now your FreeEed player, will send the NSF files to this machine, for external processing, and will return the results to you.
