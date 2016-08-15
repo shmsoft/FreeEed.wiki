@@ -4,7 +4,7 @@
 [Download](https://github.com/markkerzner/FreeEed/wiki/Download)  
 [FreeEed capabilities](https://github.com/markkerzner/FreeEed/wiki/FreeEed-capabilities)  
 [Prerequisites](https://github.com/markkerzner/FreeEed/wiki/Prerequisites)  
-[Windows particulars](https://github.com/markkerzner/FreeEed/wiki/Windows-particulars)
+[Windows particulars](https://github.com/markkerzner/FreeEed/wiki/Windows-particulars)   
 [FreeEed architecture](https://github.com/markkerzner/FreeEed/wiki/FreeEed-architecture)  
 [PDF manual](https://github.com/markkerzner/FreeEed/blob/master/doc/FreeEedManual.pdf)  
 [Concordance integration](https://github.com/markkerzner/FreeEed/blob/master/doc/FreeEed_Concordance_Integration.pdf)  
