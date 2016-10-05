@@ -9,13 +9,18 @@
 
 To install readpst, download the latest package from here: http://www.five-ten-sg.com/libpst/packages/. 
 Unzip and follow the instructions in README. 
-Before the build, you will need
+Before the build, on Ubuntu you will need
+
     sudo apt-get install python-dev
     sudo apt-get install libboost-python-dev
     sudo apt-get install libgsf-1-dev
+
+Please note that Windows comes with a proprietary version of readpst
 
 # To have OCR capabilities, you need to install Tesseract.
 
 On Ubuntu:
 
     sudo apt-get install tesseract-ocr
+
+Currently, there is no OCR capability in Windows
