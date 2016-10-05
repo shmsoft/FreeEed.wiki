@@ -13,3 +13,9 @@ Before the build, you will need
 * `sudo apt-get install python-dev`
 * `sudo apt-get install libboost-python-dev`
 * `sudo apt-get install libgsf-1-dev`
+
+# To have OCR capabilities, you need to install Tesseract.
+
+On Ubuntu:
+
+    sudo apt-get install tesseract-ocr
