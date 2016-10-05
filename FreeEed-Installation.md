@@ -10,9 +10,9 @@
 To install readpst, download the latest package from here: http://www.five-ten-sg.com/libpst/packages/. 
 Unzip and follow the instructions in README. 
 Before the build, you will need
-* `sudo apt-get install python-dev`
-* `sudo apt-get install libboost-python-dev`
-* `sudo apt-get install libgsf-1-dev`
+    sudo apt-get install python-dev
+    sudo apt-get install libboost-python-dev
+    sudo apt-get install libgsf-1-dev
 
 # To have OCR capabilities, you need to install Tesseract.
 
