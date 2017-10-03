@@ -3,13 +3,15 @@
 # Installation
 
 1. Install Ubuntu
-1. Install the latest Java from Oracle/Sun. If you already have Java, it will do.
+1. Install the latest Java from Oracle/Sun (if you don't have it)
+
     sudo apt-get update && sudo apt-get -y upgrade
     sudo apt-get install software-properties-common
     sudo apt-add-repository ppa:webupd8team/java
     sudo apt-get update
     sudo apt install oracle-java8-installer
-1. Unpack the  zip into the your home folder. 
+
+1. Unpack the zip into the install your home folder. 
 1. Verify the install by double-clicking on `run_gui.sh`.
 
 To install readpst, download the latest package from here: http://www.five-ten-sg.com/libpst/packages/. 
