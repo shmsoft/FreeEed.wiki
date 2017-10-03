@@ -2,8 +2,8 @@
 
 # Installation
 
-1. Install Ubuntu
-1. Install the latest Java from Oracle/Sun (if you don't have it)
+Install Ubuntu 
+Install the latest Java from Oracle/Sun (if you don't have it) 
 
     sudo apt-get update && sudo apt-get -y upgrade 
     sudo apt-get install software-properties-common 
