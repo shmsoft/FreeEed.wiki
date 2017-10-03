@@ -11,8 +11,8 @@ Install the latest Java from Oracle/Sun (if you don't have it)
     sudo apt-get update 
     sudo apt install oracle-java8-installer 
 
-1. Unpack the zip into the install your home folder. 
-1. Verify the install by double-clicking on `run_gui.sh`.
+Unpack the zip into the install your home folder  
+Verify the install by double-clicking on `run_gui.sh`   
 
 To install readpst, download the latest package from here: http://www.five-ten-sg.com/libpst/packages/. 
 Unzip and follow the instructions in README. 
