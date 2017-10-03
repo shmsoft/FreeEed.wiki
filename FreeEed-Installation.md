@@ -15,7 +15,12 @@ Unpack the zip into the install your home folder
 Verify the install by double-clicking on `run_gui.sh`   
 
 To install readpst, download the latest package from here: http://www.five-ten-sg.com/libpst/packages/. 
-Unzip and follow the instructions in README. 
+Unzip
+
+    http://www.five-ten-sg.com/libpst/packages/libpst-0.6.71.tar.gz  
+    tar xf libpst-0.6.71.tar.gz 
+
+and follow the instructions in README. 
 Before the build, on Ubuntu you will need
 
     sudo apt-get install python-dev
