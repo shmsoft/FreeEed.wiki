@@ -27,6 +27,11 @@ Before the build, on Ubuntu you will need
     sudo apt-get install libboost-python-dev
     sudo apt-get install libgsf-1-dev
 
+
+     ./configure  
+      make  
+      sudo  make install
+
 Please note that Windows comes with a proprietary version of readpst
 
 # To have OCR capabilities, you need to install Tesseract.
