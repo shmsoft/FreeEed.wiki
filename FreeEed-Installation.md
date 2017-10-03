@@ -2,7 +2,7 @@
 
 # Installation
 
-Install Ubuntu 
+Install Ubuntu  
 Install the latest Java from Oracle/Sun (if you don't have it) 
 
     sudo apt-get update && sudo apt-get -y upgrade 
