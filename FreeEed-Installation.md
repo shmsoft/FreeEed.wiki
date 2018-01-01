@@ -22,9 +22,9 @@ To install readpst
 and follow the instructions in README. 
 Before the build, on Ubuntu you will need
 
-    sudo apt-get install python-dev
-    sudo apt-get install libboost-python-dev
-    sudo apt-get install libgsf-1-dev
+    sudo apt-get install python-dev -y
+    sudo apt-get install libboost-python-dev -y
+    sudo apt-get install libgsf-1-dev -y
 
 
      ./configure  
