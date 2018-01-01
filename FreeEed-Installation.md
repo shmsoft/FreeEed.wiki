@@ -14,10 +14,9 @@ Install the latest Java from Oracle/Sun (if you don't have it)
 Unpack the zip into the install your home folder  
 Verify the install by double-clicking on `run_gui.sh`   
 
-To install readpst, download the latest package from here: http://www.five-ten-sg.com/libpst/packages/. 
-Unzip
+To install readpst
 
-    http://www.five-ten-sg.com/libpst/packages/libpst-0.6.71.tar.gz  
+    wget https://s3.amazonaws.com/shmsoft/libpst-0.6.71.tar.gz
     tar xf libpst-0.6.71.tar.gz 
 
 and follow the instructions in README. 
