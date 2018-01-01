@@ -26,7 +26,7 @@ Before the build, on Ubuntu you will need
     sudo apt-get install libboost-python-dev -y
     sudo apt-get install libgsf-1-dev -y
 
-
+     cd libpst-0.6.71/
      ./configure  
       make  
       sudo  make install
