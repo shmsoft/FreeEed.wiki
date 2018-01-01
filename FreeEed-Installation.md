@@ -27,6 +27,7 @@ Before the build, on Ubuntu you will need
     sudo apt-get install libgsf-1-dev -y
 
      cd libpst-0.6.71/
+     export PYTHON_VERSION=2
      ./configure  
       make  
       sudo  make install
