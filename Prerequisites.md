@@ -29,7 +29,17 @@ brew cask install wkhtmltopdf
 brew install tesseract 
 ```
 
+Some MacOS users have reported that they had to disable ElasticSearch Machine Learning in order to circumvent an exception related to that functionality.  If (and only if) that happens, then disable ElasticSearch Machine Learning altogether:
 
+```bash
+vi config/elasticsearch.yml
+
+```
+Add the following line to the bottom of the file:
+
+```bash
+xpack.ml.enabled : false
+```
 
 
 ### Install on Linux
