@@ -1,4 +1,4 @@
-#Prerequisites
+# Prerequisites
 
 8 GB RAM or more and sufficient hard drive space for eDiscovery are recommended
 
@@ -29,13 +29,11 @@ Linux users:
 sudo apt install wkhtmltopdf libpst tesseract
 ```
 
-
-
 ### Virtual Machine:
 
 * You can run FreeEed VM in VirtualBox
 
-###Amazon Cloud:
+### Amazon Cloud:
 
 * You can run the same FreeEed VM as a single workstation on Amazon. Use appropriate geographically located center depending on where you are and what your privacy regulations require.  
 * Hadoop cluster processing on Amazon. FreeEed manages your clusters for you.
