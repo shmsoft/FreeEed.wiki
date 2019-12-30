@@ -2,7 +2,7 @@
 
 8 GB RAM or more and sufficient hard drive space for eDiscovery are recommended
 
-###Single-workstation:  
+### Single-workstation:  
 
 * FreeEed works in Windows, Mac or Linux.  
 * Java 7 or later needs to be installed  
@@ -10,7 +10,28 @@
 * For image creation (PDF) you need OpenOffice or OfficeLibre  
 * On Linux, you need to install utilities: readpst, tesseract, etc. FreeEed will tell you which utilities you need if you are missing any, and how to install them.
 
-###Virtual Machine:
+### Install on MacOS:
+
+MacOS users should install the following:
+
+```bash
+brew install libpst # Libpst /readpst
+brew cask install libreoffice #Libreoffice install
+brew cask install wkhtmltopdf
+brew install tesseract 
+```
+
+### Install on Linux
+
+Linux users:
+
+```bash
+sudo apt install wkhtmltopdf libpst tesseract
+```
+
+
+
+### Virtual Machine:
 
 * You can run FreeEed VM in VirtualBox
 
