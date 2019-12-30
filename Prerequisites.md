@@ -26,7 +26,10 @@ brew install tesseract
 Linux users:
 
 ```bash
-sudo apt install wkhtmltopdf libpst tesseract
+sudo apt-get install python-dev -y
+sudo apt-get install libboost-python-dev -y
+sudo apt-get install libgsf-1-dev -y
+sudo apt install wkhtmltopdf libpst tesseract -y
 ```
 
 ### Virtual Machine:
