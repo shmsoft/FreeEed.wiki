@@ -12,7 +12,15 @@
 
 ### Install on MacOS:
 
+First allow apps downloaded "from anywhere:"
+
+```bash
+sudo spctl --master-disable
+```
+
 MacOS users should install the following:
+
+
 
 ```bash
 brew install libpst # Libpst /readpst
@@ -20,6 +28,9 @@ brew cask install libreoffice #Libreoffice install
 brew cask install wkhtmltopdf
 brew install tesseract 
 ```
+
+
+
 
 ### Install on Linux
 
@@ -30,6 +41,7 @@ sudo apt-get install python-dev -y
 sudo apt-get install libboost-python-dev -y
 sudo apt-get install libgsf-1-dev -y
 sudo apt install wkhtmltopdf libpst tesseract -y
+
 ```
 
 ### Virtual Machine:
