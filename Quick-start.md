@@ -29,4 +29,4 @@
 * Open "Review" from the Player
 
 ### Process your data on Amazon
-* Or write to [support](mailto:hello@scaia.ai)
+* Or write to <a href="mailto:hello@scaia.ai">support</a>
