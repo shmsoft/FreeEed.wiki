@@ -3,5 +3,5 @@
 * A processing bureau that wants to build its own eDiscovery solution that is simple, free, scalable, and extensible
 * A corporation that wants to implement its own eDiscovery and/or compliance solution
 * Anybody who wants to have fun with eDiscovery
-* Supported by [Scaia](www.scaia.ai)
+* Supported by [Scaia](https://scaia.ai/)
 
