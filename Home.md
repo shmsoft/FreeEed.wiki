@@ -1,4 +1,4 @@
-[Purpose of the project](https://github.com/markkerzner/FreeEed/wiki/Purpose-of-the-project)  
+[Purpose of the software](https://github.com/markkerzner/FreeEed/wiki/Purpose-of-the-project)  
 [Who is it for](https://github.com/markkerzner/FreeEed/wiki/Who-is-it-for)  
 [Quick start](https://github.com/markkerzner/FreeEed/wiki/Quick-Start)  
 [Download](https://github.com/markkerzner/FreeEed/wiki/Download)  
