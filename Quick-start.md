@@ -28,5 +28,6 @@
 ### Review
 * Open "Review" from the Player
 
-### Process your data on Amazon
-* Or write to <a href="mailto:hello@scaia.ai">support</a>
+### Process your data in the cloud
+* Run on a cloud virtual machine
+* Or write to hello@scaia.ai
