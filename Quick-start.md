@@ -2,7 +2,7 @@
 
 ### To run the program on Windows, Mac, Linux
 
-1. Go to the [Download section here](http://freeeed.org/index.php/download), download the complete pack  
+1. Go to the [Download section here](https://scaia.ai/download/), download the complete pack  
 2. Unzip
 3. Run start_all.bat in Windows, start_all.sh in Mac or Linux
  
@@ -14,21 +14,19 @@
 
 ### Process data
 
-* We suggest to first run through provided sample project, to verify the install
-* Create your project
-* Add your local folders/remote files
+* We suggest to first run through the provided sample project, to verify the install
+* Open the provided sample project
 * Stage the data: Process -> Stage
 * Process it locally: Process -> Process Locally
 
 ### See the results
 
 * Open the output folder: Review -> Open output folder
-* Check the metadata.txt files, containing all processed documents and their metadata
-* The native zip, containing the original native files been processed
+* Check the metadata.csv files, containing all processed documents and their metadata
+* The native.zip, containing the original native files, text, and exceptions
 
 ### Review
-* Open "Review" from the Player, or open http://localhost:8983/solr/admin in your browser
+* Open "Review" from the Player
 
 ### Process your data on Amazon
-* See the manual
-* Or inquire
+* Or write to [support](mailto:hello@scaia.ai)
