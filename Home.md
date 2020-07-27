@@ -1,7 +1,7 @@
 [Purpose of the software](https://github.com/markkerzner/FreeEed/wiki/Purpose-of-the-project)  
 [Who is it for](https://github.com/markkerzner/FreeEed/wiki/Who-is-it-for)  
-[Quick start](https://github.com/markkerzner/FreeEed/wiki/Quick-Start)  
-[Changelog](https://github.com/shmsoft/FreeEed/wiki/Changelog)   
+[Quick start](https://github.com/markkerzner/FreeEed/wiki/Quick-Start)    
+[Review](https://github.com/markkerzner/FreeEed/wiki/Review)    
 [Download](https://github.com/markkerzner/FreeEed/wiki/Download)  
 [FreeEed capabilities](https://github.com/markkerzner/FreeEed/wiki/FreeEed-capabilities)  
 [Prerequisites](https://github.com/markkerzner/FreeEed/wiki/Prerequisites)  
@@ -10,4 +10,4 @@
 [PDF manual](https://github.com/markkerzner/FreeEed/blob/master/doc/FreeEedManual.pdf)  
 [Concordance integration](https://github.com/markkerzner/FreeEed/blob/master/doc/FreeEed_Concordance_Integration.pdf)  
 [Lotus Notes processing](https://github.com/markkerzner/FreeEed/wiki/Lotus-Notes-Processing)  
-    
+[Changelog](https://github.com/shmsoft/FreeEed/wiki/Changelog)
