@@ -47,10 +47,8 @@ xpack.ml.enabled : false
 Linux users:
 
 ```bash
-sudo apt-get install python-dev -y
-sudo apt-get install libboost-python-dev -y
-sudo apt-get install libgsf-1-dev -y
-sudo apt install wkhtmltopdf libpst tesseract -y
+sudo apt-get install pst-utils
+sudo apt install wkhtmltopdf tesseract -y
 
 ```
 
