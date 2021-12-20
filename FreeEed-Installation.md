@@ -2,42 +2,6 @@
 
 # Installation
 
-Install Ubuntu  
-Install the latest Java from Oracle/Sun (if you don't have it) 
-
-    sudo apt-get update && sudo apt-get -y upgrade 
-    sudo apt-get install software-properties-common 
-    sudo apt-add-repository ppa:webupd8team/java 
-    sudo apt-get update 
-    sudo apt install oracle-java8-installer 
-
-Unpack the zip into the install your home folder  
-Verify the install by double-clicking on `run_gui.sh`   
-
-To install readpst
-
-    wget https://s3.amazonaws.com/shmsoft/libpst-0.6.71.tar.gz
-    tar xf libpst-0.6.71.tar.gz 
-
-and follow the instructions in README. 
-Before the build, on Ubuntu you will need
-
-    sudo apt-get install python-dev -y
-    sudo apt-get install libboost-python-dev -y
-    sudo apt-get install libgsf-1-dev -y
-
-     cd libpst-0.6.71/
-     export PYTHON_VERSION=2
-     ./configure  
-      make  
-      sudo  make install
-
-Please note that Windows comes with a proprietary version of readpst
-
-# To have OCR capabilities, you need to install Tesseract.
-
-On Ubuntu:
-
-    sudo apt-get install tesseract-ocr
-
-Currently, there is no OCR capability in Windows
+* Install Java. [Amazon Coretto](https://aws.amazon.com/corretto/) works great!
+  * Don't forget to set JAVA_HOME and JRE_HOME. Again, follow [Coretto instructions](https://aws.amazon.com/corretto/).
+* Unzip your download and run "start_all.bat" in Windows or  "start_all.sh" on Mac or Linux
