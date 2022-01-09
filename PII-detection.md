@@ -1,4 +1,4 @@
-Starting with version 9.1.1, I have added PII using Inabia or Amazon. The PII settings are in the AI Advisor tab of the project setup.
+Starting with version 9.1.1, FreeEed can detect PII using Inabia or Amazon. The PII settings are in the AI Advisor tab of the project setup.
 
 So, first, you need to choose whether you want PII analysis or not and do you want to detect PII using Inabia or Amazon. You will need to set up the number of documents you wish to analyze per project. That is because this service is slow. Amazon takes 30 minutes to analyze 2,000 documents. 
 
