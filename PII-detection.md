@@ -4,6 +4,6 @@ So, first, you need to choose whether you want PII analysis or not and do you wa
 
 For the Inabia service, you would need Inabia to give you a token. I (mark@scaia.ai) can ask them to provide you with a token if you want.
 
-For Amazon, you will need an Amazon account, two keys that Amazon will give you, and a payment method. Amazon charges you directly using your account, and I am not putting anything on top of your payments to them. The prices are, in my opinion, very low. Here they are https://aws.amazon.com/comprehend/pricing/.
+For Amazon, you will need an Amazon account, two keys that Amazon will give you, and a payment method. Amazon charges you directly using your account, and I am not putting anything on top of your payments to them. The prices are, in my opinion, very low. Here they are https://aws.amazon.com/comprehend/pricing/. Some very rough estimates, with **no promises of precision**. 10,000 characters per document are 100 units. Each unit is .01 cents. Thus, each document is 1 cent for PII analysis, payable to Amazon.
 
 Another thing that I need to mention is that Amazon works, but in using Inabia, I am hitting some glitches, and they are debugging this.
