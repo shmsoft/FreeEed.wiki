@@ -4,6 +4,7 @@
 [Review](https://github.com/markkerzner/FreeEed/wiki/Review)    
 [Download](https://github.com/markkerzner/FreeEed/wiki/Download)  
 [FreeEed capabilities](https://github.com/markkerzner/FreeEed/wiki/FreeEed-capabilities)  
+[Q&A](https://github.com/shmsoft/FreeEed/wiki/Q&A)   
 [PII detection](https://github.com/shmsoft/FreeEed/wiki/PII-detection)   
 [Prerequisites](https://github.com/markkerzner/FreeEed/wiki/Prerequisites)  
 [Windows particulars](https://github.com/markkerzner/FreeEed/wiki/Windows-particulars)   
