@@ -13,4 +13,5 @@
 [Concordance integration](https://github.com/markkerzner/FreeEed/blob/master/doc/FreeEed_Concordance_Integration.pdf)  
 [Lotus Notes processing](https://github.com/markkerzner/FreeEed/wiki/Lotus-Notes-Processing)  
 [Deduplication for emails](https://github.com/shmsoft/FreeEed/wiki/Deduplication-for-emails)  
-[Changelog](https://github.com/shmsoft/FreeEed/wiki/Changelog)
+[Changelog](https://github.com/shmsoft/FreeEed/wiki/Changelog)   
+[Support](https://scaia.ai/contact/)   
