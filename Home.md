@@ -5,7 +5,6 @@
 [Download](https://github.com/markkerzner/FreeEed/wiki/Download)  
 [FreeEed capabilities](https://github.com/markkerzner/FreeEed/wiki/FreeEed-capabilities)  
 [Q&A](https://github.com/shmsoft/FreeEed/wiki/Q&A)   
-[PII detection](https://github.com/shmsoft/FreeEed/wiki/PII-detection)   
 [Prerequisites](https://github.com/markkerzner/FreeEed/wiki/Prerequisites)  
 [Windows particulars](https://github.com/markkerzner/FreeEed/wiki/Windows-particulars)   
 [FreeEed architecture](https://github.com/markkerzner/FreeEed/wiki/FreeEed-architecture)  
@@ -15,3 +14,7 @@
 [Deduplication for emails](https://github.com/shmsoft/FreeEed/wiki/Deduplication-for-emails)  
 [Changelog](https://github.com/shmsoft/FreeEed/wiki/Changelog)   
 [Support](https://scaia.ai/contact/)   
+
+### AI Advisor   
+[PII detection](https://github.com/shmsoft/FreeEed/wiki/PII-detection)   
+[Text summarization](https://github.com/shmsoft/FreeEed/wiki/text-summarization)   
