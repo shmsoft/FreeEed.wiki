@@ -1,6 +1,9 @@
 ### Text summarization
 
-* Documentation coming
+* To create an automatic summary of every document, just click the checkbox "AI Advisor" tab of the settings.
+
+![ss](https://user-images.githubusercontent.com/603769/154150859-5876e5a5-f066-4073-ae9f-db15f53c6829.png)
+
 
 Here is an example
 
