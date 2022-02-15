@@ -2,6 +2,7 @@
 [Who is it for](https://github.com/markkerzner/FreeEed/wiki/Who-is-it-for)  
 [Quick start](https://github.com/markkerzner/FreeEed/wiki/Quick-Start)    
 [Review](https://github.com/markkerzner/FreeEed/wiki/Review)    
+[Search](https://github.com/markkerzner/FreeEed/wiki/Search)    
 [Download](https://github.com/markkerzner/FreeEed/wiki/Download)  
 [FreeEed capabilities](https://github.com/markkerzner/FreeEed/wiki/FreeEed-capabilities)  
 [Q&A](https://github.com/shmsoft/FreeEed/wiki/Q&A)   
