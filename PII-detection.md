@@ -17,6 +17,8 @@ Address: 1301 McKinney St #2400, Houston, TX 77010
 
 The PII settings are in the AI Advisor tab of the project setup.
 
+![inabia](https://user-images.githubusercontent.com/603769/158876658-00e928e0-c94d-4489-a2f7-7672a8bb36ad.png)
+
 
 So, first, you need to choose whether you want PII analysis or not and do you want to detect PII using Inabia or Amazon. You will need to set up the number of documents you wish to analyze per project. That is because this service is slow. Amazon takes 30 minutes to analyze 2,000 documents. Inabia time is similar.
 
