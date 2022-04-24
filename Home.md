@@ -5,6 +5,7 @@
 [Search](https://github.com/markkerzner/FreeEed/wiki/Search)    
 [Download](https://github.com/markkerzner/FreeEed/wiki/Download)  
 [FreeEed capabilities](https://github.com/markkerzner/FreeEed/wiki/FreeEed-capabilities)  
+[Choice of processing engine](https://github.com/shmsoft/FreeEed/wiki/Processing-engine-choice)   
 [Q&A](https://github.com/shmsoft/FreeEed/wiki/Q&A)   
 [Prerequisites](https://github.com/markkerzner/FreeEed/wiki/Prerequisites)  
 [Windows particulars](https://github.com/markkerzner/FreeEed/wiki/Windows-particulars)   
