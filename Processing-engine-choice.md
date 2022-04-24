@@ -2,3 +2,7 @@ Starting from version 9.4.0, you have two processing engines, Standard and Spark
 
 ![pp](https://user-images.githubusercontent.com/603769/164994863-338dafac-9793-410b-a95f-582892875480.png)
 
+If you choose the Spark processing engine, you need to supply parameters.
+
+![spark-parameters](https://user-images.githubusercontent.com/603769/164994996-96c23a27-1c59-4f9b-bc90-ee98615ab9cc.png)
+
