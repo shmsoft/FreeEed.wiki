@@ -16,6 +16,6 @@
 [Changelog](https://github.com/shmsoft/FreeEed/wiki/Changelog)   
 [Support](https://scaia.ai/contact/)   
 
-### AI Advisor   
+### AI Advisor (Premium)      
 [PII detection](https://github.com/shmsoft/FreeEed/wiki/PII-detection)   
 [Text summarization](https://github.com/shmsoft/FreeEed/wiki/text-summarization)   
