@@ -1,6 +1,6 @@
 __"Review"__ is the review part of the FreeEed software. 
 
-* It is intended for you to review eDiscovery documents processed by FreeEed. In the FreeEED main window, chose "Review" - "Go to review". You will be taken to the login screen:
+* It is intended for you to review eDiscovery documents processed by FreeEed. In the FreeEed main window, chose "Review" - "Go to review". You will be taken to the login screen:
 
 ![](https://github.com/shmsoft/FreeEed/blob/dev/doc/Review-01.png)
 
