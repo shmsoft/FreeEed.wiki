@@ -2,19 +2,17 @@
 
 ### To run the program on Windows, Mac, Linux
 
-1. Go to the [Download section here](https://scaia.ai/download/), download the complete pack  
+1. Go to the [here](https://shmsoft.s3.amazonaws.com/releases/freeeed_complete_pack-9.3.6.zip), download the complete pack  
 2. Unzip
 3. Run start_all.bat in Windows, start_all.sh in Mac or Linux
  
-### To run in VirtualBox or VMWare
-
-1. Download the *.ova file
-2. Import appliance in VirtualBox or open in VMWare Player
-3. Run start_all.sh in the FreeEed folder
+Optional
+* [Demo in Linux](https://github.com/shmsoft/FreeEed/blob/mark/doc/FreeEed-demo.md)
+* [Demo in Windows] (https://us02web.zoom.us/rec/share/7nXXprdCr0mZICALrV1HRmPD4K8jRDg_JJAAqW-8vkmOd-3L_pOluQfQ0TZ-s7IY.0ZW-gPun-2dsYGzB)
 
 ### Process data
 
-* We suggest to first run through the provided sample project, to verify the install
+* We suggest first running through the provided sample project to verify the install
 * Open the provided sample project
 * Stage the data: Process -> Stage
 * Process it locally: Process -> Process Locally
@@ -28,6 +26,3 @@
 ### Review
 * Open "Review" from the Player
 
-### Process your data in the cloud
-* Run on a cloud virtual machine
-* Or write to hello@scaia.ai
