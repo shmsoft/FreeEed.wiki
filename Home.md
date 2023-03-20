@@ -1,3 +1,4 @@
+[Warning: recent bug](https://github.com/shmsoft/FreeEed/wiki/Recent-bug)
 [Purpose of the software](https://github.com/markkerzner/FreeEed/wiki/Purpose-of-the-project)  
 [Who is it for](https://github.com/markkerzner/FreeEed/wiki/Who-is-it-for)  
 [Quick start](https://github.com/markkerzner/FreeEed/wiki/Quick-Start)    
