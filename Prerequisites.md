@@ -5,7 +5,7 @@
 ### Single-workstation:  
 
 * FreeEed works in Windows, Mac or Linux.  
-* Java 8 or later needs to be installed  
+* Java 8 or later needs to be installed. [Amazon Coretto](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html) is recommended. 
 * MS Office/Outlook are not needed  
 * For image creation (PDF) you need OpenOffice or OfficeLibre  
 * On Linux, you need to install utilities: readpst, tesseract, etc. FreeEed will tell you which utilities you need if you are missing any, and how to install them.
