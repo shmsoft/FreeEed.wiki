@@ -5,7 +5,7 @@
 ### Single-workstation:  
 
 * FreeEed works in Windows, Mac or Linux.  
-* Java 7 or later needs to be installed  
+* Java 8 or later needs to be installed  
 * MS Office/Outlook are not needed  
 * For image creation (PDF) you need OpenOffice or OfficeLibre  
 * On Linux, you need to install utilities: readpst, tesseract, etc. FreeEed will tell you which utilities you need if you are missing any, and how to install them.
@@ -47,9 +47,9 @@ xpack.ml.enabled : false
 Linux users:
 
 ```bash
-sudo apt-get install pst-utils
+sudo apt update
+sudo apt install pst-utils
 sudo apt install wkhtmltopdf tesseract -y
-
 ```
 
 ### Virtual Machine:
