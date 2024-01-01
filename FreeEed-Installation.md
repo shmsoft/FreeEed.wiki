@@ -3,6 +3,7 @@
   * sudo apt update
   * sudo apt install pst-utils
   * sudo apt install wkhtmltopdf tesseract -y
+  * sudo apt install nautilus
 * On Mac
   * `brew install libpst`
 * Unzip your download and run "start_all.bat" in Windows or  "start_all.sh" on Mac or Linux
