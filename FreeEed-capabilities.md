@@ -1,9 +1,10 @@
-## Capabilities
+## Capabilities (some require support)
 
 * Works in Windows, Mac, Linux, VirtualBox, Amazon AWS cloud
-* Ability to process over 1,400 file types, including MS Office and PST files (Tika formats and more)
+* Ability to process over 1,400 file types, including MS Office and PST files ([Tika formats](https://tika.apache.org/) and more)
 * OCR
-* Culling
-* Deduplication, for documents and emails
-* Document review (through the companion project FreeEedUI)
-* Imaging, that is, conversion of documents to PDF
+* AI (talk to your eDiscovery documents)
+* AI (responsive, privileged, smoking gun - under development)
+* Video and audio transcription
+* Document review
+* "Imaging" - that is, conversion of documents to PDF
