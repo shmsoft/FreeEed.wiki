@@ -16,6 +16,7 @@
 [Deduplication for emails](https://github.com/shmsoft/FreeEed/wiki/Deduplication-for-emails)  
 [Changelog](https://github.com/shmsoft/FreeEed/wiki/Changelog)   
 [Support](https://scaia.ai/contact/)   
+[Upgrade](https://github.com/shmsoft/FreeEed/wiki/Upgrade)   
 
 ### AI Advisor (Premium)      
 [PII detection](https://github.com/shmsoft/FreeEed/wiki/PII-detection)   
