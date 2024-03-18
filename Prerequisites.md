@@ -49,7 +49,7 @@ Linux users:
 ```bash
 sudo apt update
 sudo apt install pst-utils
-sudo apt install wkhtmltopdf tesseract -y
+sudo apt install wkhtmltopdf 
 ```
 
 ### Virtual Machine:
