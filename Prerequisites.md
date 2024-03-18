@@ -59,4 +59,3 @@ sudo apt install wkhtmltopdf
 ### Amazon Cloud:
 
 * You can run the same FreeEed VM as a single workstation on Amazon. Use appropriate geographically located center depending on where you are and what your privacy regulations require.  
-* Hadoop cluster processing on Amazon. FreeEed manages your clusters for you.
