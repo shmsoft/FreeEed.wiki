@@ -1,5 +1,8 @@
 # FreeEed quick start
 
+### Save yourself the trouble and ask for a VM  
+* Write to mark@scaia.ai
+
 ### To run the program on Windows, Mac, Linux
 
 1. Go to the [here](https://shmsoft.s3.amazonaws.com/releases/freeeed_complete_pack-9.3.6.zip), download the complete pack  
