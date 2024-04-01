@@ -17,6 +17,6 @@
 [Support](https://scaia.ai/contact/)   
 [Upgrade](https://github.com/shmsoft/FreeEed/wiki/Upgrade)   
 
-### AI Advisor (Premium)      
+### AI Advisor      
 [PII detection](https://github.com/shmsoft/FreeEed/wiki/PII-detection)   
 [Text summarization](https://github.com/shmsoft/FreeEed/wiki/text-summarization)   
