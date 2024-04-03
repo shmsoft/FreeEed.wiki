@@ -50,6 +50,7 @@ Linux users:
 sudo apt update
 sudo apt install pst-utils
 sudo apt install wkhtmltopdf 
+sudo apt-get install tesseract-ocr  
 ```
 
 ### Virtual Machine:
