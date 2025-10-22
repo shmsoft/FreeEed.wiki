@@ -12,7 +12,9 @@
 Optional
 * [Demo in Linux](https://github.com/shmsoft/FreeEed/blob/mark/doc/FreeEed-demo.md)
 * [Demo in Windows](https://us02web.zoom.us/rec/share/7nXXprdCr0mZICALrV1HRmPD4K8jRDg_JJAAqW-8vkmOd-3L_pOluQfQ0TZ-s7IY.0ZW-gPun-2dsYGzB)
-
+* On AWS with RDP
+  * ssh -i yourkey.pem ubuntu@<new_public_ip>
+  * sudo passwd ubuntu <then your RDP password>
 ### Process data
 
 * We suggest first running through the provided sample project to verify the install
