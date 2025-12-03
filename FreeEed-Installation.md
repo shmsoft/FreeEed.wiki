@@ -7,4 +7,12 @@
   * sudo apt install nautilus
 * On Mac
   * `brew install libpst`
-* Unzip your download and run "start_all.bat" in Windows or  "start_all.sh" on Mac or Linux
+* Unzip your download 
+* Find your folder `freeeed_complete_pack`, and `cd freeeed_complete_pack`
+
+* For AIAdvisor
+* `cd python`
+* ./how_to_run_first_time.sh
+* place `.env` in this folder
+* cd ..
+* `./start_all.sh`
