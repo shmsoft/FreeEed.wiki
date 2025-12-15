@@ -8,6 +8,8 @@
   * sudo apt install nautilus
 * On Mac
   * `brew install libpst`
+* On Windows
+  * TODO
 * Unzip your download 
 * Find your folder `freeeed_complete_pack`, and `cd freeeed_complete_pack`
 ### For AIAdvisor
