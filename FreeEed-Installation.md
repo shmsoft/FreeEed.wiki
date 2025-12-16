@@ -9,7 +9,7 @@
   * `brew install libpst`
 * On Windows
   * Install Java: [Amazon Coretto](https://aws.amazon.com/corretto/).
-  * Install Python: [Python](https://www.python.org/downloads/windows/) (choose Python 3.12)
+  * Install Python: [Python](https://www.python.org/downloads/release/python-3128/) (choose Python 3.12)
 * Unzip your download 
 * Find your folder `freeeed_complete_pack`, and `cd freeeed_complete_pack`
 ### For AIAdvisor
