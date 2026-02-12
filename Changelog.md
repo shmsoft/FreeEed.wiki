@@ -3,6 +3,8 @@
 ## Version 10.7.3
 ### Added
 - Minimized user settings requirements
+- Including AI:
+    - AI: talking to your documents, RAG implementation
 ### Improved
 - Processing progress indicator
 
