@@ -1,6 +1,6 @@
 # Changelog
 
-## Version 10.7.3
+## Version 10.8.0
 ### Added
 - Minimized user settings requirements
 - Including AI:
