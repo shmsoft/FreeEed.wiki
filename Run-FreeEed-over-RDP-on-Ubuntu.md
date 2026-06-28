@@ -86,21 +86,28 @@ ssh -i yourkey.pem -L 3389:localhost:3389 ubuntu@your_server_ip
 
 ## 6. Install and run FreeEed in the RDP session
 
-Once you're on the remote desktop, follow the full
-[installation instructions](https://github.com/shmsoft/FreeEed/wiki/FreeEed-Installation).
-In short:
+Once you're on the remote desktop, follow the
+[installation instructions](https://github.com/shmsoft/FreeEed/wiki/FreeEed-Installation)
+to install Java and any optional tools, then download and unzip the
+[complete pack](https://github.com/shmsoft/FreeEed/wiki/Download),
+`cd freeeed_complete_pack`, and run `./start_all.sh`. Verify with the bundled
+sample project (see [Quick start](https://github.com/shmsoft/FreeEed/wiki/Quick-start)).
 
-1. Install the prerequisites — Java ([Amazon Corretto](https://aws.amazon.com/corretto/))
-   plus a few packages:
-   ```bash
-   sudo apt update
-   sudo apt install -y pst-utils wkhtmltopdf tesseract-ocr nautilus
-   ```
-2. Download the complete pack from the
-   [Download](https://github.com/shmsoft/FreeEed/wiki/Download) page and unzip it.
-3. `cd freeeed_complete_pack` and run `./start_all.sh`.
-4. Verify the install with the bundled sample project
-   (see [Quick start](https://github.com/shmsoft/FreeEed/wiki/Quick-start)).
+**Install a web browser.** The minimal XFCE desktop ships without one, and
+FreeEed opens the **Review** and **AI Advisor** as web pages — without a browser
+you'll get a `Failed to execute child process "www-browser"` error. Install one:
+
+```bash
+sudo apt install -y firefox        # or, lighter: sudo apt install -y epiphany-browser
+```
+
+*Prefer not to install a browser on the VM?* The Review is just a local web app
+at `http://localhost:8080/freeeedui`. Forward that port over SSH and open it in
+the browser on your own laptop instead:
+
+```bash
+ssh -i yourkey.pem -L 8080:localhost:8080 ubuntu@your_server_ip
+```
 
 Document conversion (LibreOffice/`soffice`) and OCR run inside this session just
 as they do locally — no extra display configuration is needed.
@@ -117,6 +124,10 @@ as they do locally — no extra display configuration is needed.
 - **Authentication popups inside the desktop** (color profile / system prompts):
   harmless on a server; click *Cancel*, or install
   `sudo apt install -y policykit-1-gnome` to dismiss them.
+- **`Failed to execute child process "www-browser"`:** no web browser is
+  installed (the minimal desktop has none), so the Review/AI pages can't open.
+  Install one — `sudo apt install -y firefox` — or open the Review from your
+  laptop via the SSH port-forward in step 6.
 
 See also: [Quick start](https://github.com/shmsoft/FreeEed/wiki/Quick-start),
 [Prerequisites](https://github.com/shmsoft/FreeEed/wiki/Prerequisites).
