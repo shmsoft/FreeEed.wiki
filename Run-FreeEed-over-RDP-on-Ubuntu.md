@@ -95,11 +95,21 @@ sample project (see [Quick start](https://github.com/shmsoft/FreeEed/wiki/Quick-
 
 **Install a web browser.** The minimal XFCE desktop ships without one, and
 FreeEed opens the **Review** and **AI Advisor** as web pages — without a browser
-you'll get a `Failed to execute child process "www-browser"` error. Install one:
+you'll get a `Failed to execute child process "www-browser"` error. Install
+Google Chrome and make it the default:
 
 ```bash
-sudo apt install -y firefox        # or, lighter: sudo apt install -y epiphany-browser
+cd /tmp
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+sudo apt install -y ./google-chrome-stable_current_amd64.deb
+
+# point the www-browser alternative at Chrome (the handler XFCE looks for)
+sudo update-alternatives --install /usr/bin/www-browser www-browser /usr/bin/google-chrome-stable 200
+sudo update-alternatives --set www-browser /usr/bin/google-chrome-stable
+xdg-settings set default-web-browser google-chrome.desktop
 ```
+
+Test it with `xdg-open https://example.com`.
 
 *Prefer not to install a browser on the VM?* The Review is just a local web app
 at `http://localhost:8080/freeeedui`. Forward that port over SSH and open it in
@@ -126,8 +136,8 @@ as they do locally — no extra display configuration is needed.
   `sudo apt install -y policykit-1-gnome` to dismiss them.
 - **`Failed to execute child process "www-browser"`:** no web browser is
   installed (the minimal desktop has none), so the Review/AI pages can't open.
-  Install one — `sudo apt install -y firefox` — or open the Review from your
-  laptop via the SSH port-forward in step 6.
+  Install Chrome and set it as the default (see step 6) — or open the Review from
+  your laptop via the SSH port-forward in step 6.
 
 See also: [Quick start](https://github.com/shmsoft/FreeEed/wiki/Quick-start),
 [Prerequisites](https://github.com/shmsoft/FreeEed/wiki/Prerequisites).
