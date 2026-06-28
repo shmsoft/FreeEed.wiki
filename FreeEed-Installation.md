@@ -28,6 +28,11 @@
 That's enough to launch FreeEed and process most file types — Apache Tika handles
 1,400+ formats out of the box.
 
+Installed with the Linux `.run` installer instead? It lands in
+`~/.local/share/FreeEed/`. Launch **FreeEed Control Panel** from the Applications
+menu (under *Accessories* / *Office*), or run it directly:
+`~/.local/share/FreeEed/ControlPanel.sh`.
+
 ## Optional — install only the features you need
 
 These are external tools FreeEed calls when a job needs them; install just the

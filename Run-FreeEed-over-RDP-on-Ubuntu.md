@@ -119,6 +119,10 @@ the browser on your own laptop instead:
 ssh -i yourkey.pem -L 8080:localhost:8080 ubuntu@your_server_ip
 ```
 
+If you used the Linux `.run` installer instead, launch **FreeEed Control Panel**
+from the Applications menu (under *Accessories* / *Office*), or run it directly:
+`~/.local/share/FreeEed/ControlPanel.sh`.
+
 Document conversion (LibreOffice/`soffice`) and OCR run inside this session just
 as they do locally — no extra display configuration is needed.
 
