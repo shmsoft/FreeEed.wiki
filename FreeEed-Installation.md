@@ -1,4 +1,9 @@
 ### Install FreeEed
+
+> Running on a remote Ubuntu machine (e.g. AWS)? First set up the desktop with
+> [Run FreeEed over RDP on Ubuntu](https://github.com/shmsoft/FreeEed/wiki/Run-FreeEed-over-RDP-on-Ubuntu),
+> then come back here.
+
 * Install Java. [Amazon Coretto](https://aws.amazon.com/corretto/).
   * sudo apt update
   * sudo apt install pst-utils
