@@ -6,9 +6,18 @@
 
 ## Required
 
-1. **Java 11 or later** — any distribution works
-   (e.g. [Amazon Corretto](https://aws.amazon.com/corretto/), OpenJDK, Temurin).
-   The pack does **not** bundle a Java runtime, so Java must be installed.
+1. **Java 11 or later** — any distribution works (OpenJDK, Temurin,
+   [Amazon Corretto](https://aws.amazon.com/corretto/)); the pack does **not**
+   bundle a Java runtime. To install Corretto on Ubuntu:
+
+   ```bash
+   wget -O - https://apt.corretto.aws/corretto.key | sudo gpg --dearmor -o /usr/share/keyrings/corretto-keyring.gpg
+   echo "deb [signed-by=/usr/share/keyrings/corretto-keyring.gpg] https://apt.corretto.aws stable main" | sudo tee /etc/apt/sources.list.d/corretto.list
+   sudo apt update
+   sudo apt install -y java-17-amazon-corretto-jdk
+   ```
+
+   (Or just `sudo apt install -y default-jdk` for OpenJDK.)
 2. **Download the complete pack** from the
    [Download](https://github.com/shmsoft/FreeEed/wiki/Download) page and unzip it.
 3. `cd freeeed_complete_pack`
