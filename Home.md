@@ -10,6 +10,7 @@
 [Q&A](https://github.com/shmsoft/FreeEed/wiki/Q&A)   
 [Prerequisites](https://github.com/markkerzner/FreeEed/wiki/Prerequisites)  
 [Windows particulars](https://github.com/markkerzner/FreeEed/wiki/Windows-particulars)   
+[Run over RDP on Ubuntu](https://github.com/shmsoft/FreeEed/wiki/Run-FreeEed-over-RDP-on-Ubuntu)   
 [FreeEed architecture](https://github.com/markkerzner/FreeEed/wiki/FreeEed-architecture)   
 [Concordance integration](https://github.com/markkerzner/FreeEed/blob/master/doc/FreeEed_Concordance_Integration.pdf)  
 [Lotus Notes processing](https://github.com/markkerzner/FreeEed/wiki/Lotus-Notes-Processing)  
