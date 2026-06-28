@@ -38,6 +38,19 @@ ones you'll use.
 * **PST email files** — `sudo apt install pst-utils`  *(provides `readpst`)*
 * **Imaging (convert documents to PDF)** — `sudo apt install libreoffice`
 * **OCR (text from scans / images)** — `sudo apt install tesseract-ocr`
+* **Review / AI Advisor (open in a browser)** — Ubuntu Desktop already has a
+  browser; on a minimal, server, or XFCE desktop (e.g. an RDP VM) there is none,
+  and you'll see a `Failed to execute child process "www-browser"` error.
+  Install Google Chrome and make it the default:
+
+  ```bash
+  cd /tmp
+  wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+  sudo apt install -y ./google-chrome-stable_current_amd64.deb
+  sudo update-alternatives --install /usr/bin/www-browser www-browser /usr/bin/google-chrome-stable 200
+  sudo update-alternatives --set www-browser /usr/bin/google-chrome-stable
+  xdg-settings set default-web-browser google-chrome.desktop
+  ```
 
 **macOS (Homebrew):**
 
