@@ -36,13 +36,13 @@ ones you'll use.
 **Ubuntu / Debian:**
 
 * **PST email files** — `sudo apt install pst-utils`  *(provides `readpst`)*
-* **Imaging (convert documents to PDF)** — `sudo apt install libreoffice wkhtmltopdf`
+* **Imaging (convert documents to PDF)** — `sudo apt install libreoffice`
 * **OCR (text from scans / images)** — `sudo apt install tesseract-ocr`
 
 **macOS (Homebrew):**
 
 * PST — `brew install libpst`
-* Imaging — `brew install --cask libreoffice` and `brew install wkhtmltopdf`
+* Imaging — `brew install --cask libreoffice`
 * OCR — `brew install tesseract`
 
 **Windows:** PST is handled by the bundled extractor. Install
