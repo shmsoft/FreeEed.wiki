@@ -84,14 +84,22 @@ ssh -i yourkey.pem -L 3389:localhost:3389 ubuntu@your_server_ip
 
 …then connect your RDP client to `localhost:3389`.
 
-## 6. Run FreeEed in the RDP session
+## 6. Install and run FreeEed in the RDP session
 
-Once you're on the remote desktop:
+Once you're on the remote desktop, follow the full
+[installation instructions](https://github.com/shmsoft/FreeEed/wiki/FreeEed-Installation).
+In short:
 
-1. Download the complete pack from the
+1. Install the prerequisites — Java ([Amazon Corretto](https://aws.amazon.com/corretto/))
+   plus a few packages:
+   ```bash
+   sudo apt update
+   sudo apt install -y pst-utils wkhtmltopdf tesseract-ocr nautilus
+   ```
+2. Download the complete pack from the
    [Download](https://github.com/shmsoft/FreeEed/wiki/Download) page and unzip it.
-2. Run `start_all.sh`.
-3. Verify the install with the bundled sample project
+3. `cd freeeed_complete_pack` and run `./start_all.sh`.
+4. Verify the install with the bundled sample project
    (see [Quick start](https://github.com/shmsoft/FreeEed/wiki/Quick-start)).
 
 Document conversion (LibreOffice/`soffice`) and OCR run inside this session just
