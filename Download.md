@@ -2,6 +2,8 @@
 
 ## Latest release — 10.8.4.1
 - [Complete pack (processing + review)](https://shmsoft.s3.amazonaws.com/releases/freeeed_complete_pack-10.8.4.1.zip)
+- [Windows installer](https://shmsoft.s3.us-east-1.amazonaws.com/releases/FreeEed-10.8.4.1-Windows.exe)
+- [Linux installer](https://shmsoft.s3.us-east-1.amazonaws.com/releases/FreeEed-10.8.4.1-Linux.run)
 
 ## Daily build (newest, may be unstable)
 - [Complete pack](https://shmsoft.s3.amazonaws.com/releases/freeeed_complete_pack-latest.zip)
