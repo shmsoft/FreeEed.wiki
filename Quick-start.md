@@ -1,7 +1,7 @@
 # FreeEed quick start
 
 ### Save yourself the trouble and ask for a VM  
-* Write to mark@scaia.ai
+* Write to info@scaia.ai
 
 ### To run the program on Windows, Mac, Linux
 
