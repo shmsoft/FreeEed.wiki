@@ -1,3 +1,15 @@
-To download a complete FreeEed, with processing and review, click [here](https://s3.amazonaws.com/shmsoft/freeeed_complete_pack-5.1.0.zip)
+# Download
 
-To unzip, you will need a key which can be obtained by emailing to freeeed-key@shmsoft.com
+## Latest release — 10.8.4
+- [Complete pack (processing + review)](https://shmsoft.s3.amazonaws.com/releases/freeeed_complete_pack-10.8.4.zip)
+
+## Daily build (newest, may be unstable)
+- [Complete pack](https://shmsoft.s3.amazonaws.com/releases/freeeed_complete_pack-latest.zip)
+- [Windows installer](https://shmsoft.s3.us-east-1.amazonaws.com/releases/FreeEed-latest-Windows.exe)
+- [Linux installer](https://shmsoft.s3.us-east-1.amazonaws.com/releases/FreeEed-latest-Linux.run)
+
+The zip is no longer password-protected — just unzip and run.
+Then follow the [installation instructions](https://github.com/shmsoft/FreeEed/wiki/FreeEed-Installation)
+to get started.
+
+Prefer a ready-to-run VM? Write to mark@scaia.ai.
