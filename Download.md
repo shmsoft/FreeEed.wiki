@@ -1,7 +1,7 @@
 # Download
 
-## Latest release — 10.8.4
-- [Complete pack (processing + review)](https://shmsoft.s3.amazonaws.com/releases/freeeed_complete_pack-10.8.4.zip)
+## Latest release — 10.8.4.1
+- [Complete pack (processing + review)](https://shmsoft.s3.amazonaws.com/releases/freeeed_complete_pack-10.8.4.1.zip)
 
 ## Daily build (newest, may be unstable)
 - [Complete pack](https://shmsoft.s3.amazonaws.com/releases/freeeed_complete_pack-latest.zip)
